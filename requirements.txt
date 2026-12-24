@@ -1,0 +1,10 @@
+pandas
+scipy
+statsmodels
+sqlalchemy
+pymysql
+python-dotenv
+langchain-core
+langchain-groq
+langgraph
+streamlit
