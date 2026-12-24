@@ -1,10 +1,20 @@
 <img src="banner.svg" alt="Agentic AI A/B Testing Analyst" width="100%">
 
+<a href="https://agentic-ai-a-b-testing-analyst-uujmcxtnbn2ehnaxb8roq2.streamlit.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=24&duration=2500&pause=1200&color=2DD4BF&width=600&height=45&lines=%E2%96%B6+Open+the+Live+Demo;Run+the+AI+Agent+Now" alt="Open the Live Demo">
+</a>
+
 ## <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=28&duration=2500&pause=1000&repeat=false&color=D4AF37&vCenter=true&width=700&height=60&lines=Overview" alt="Overview">
 
-An LLM agent that evaluates a mobile game A/B test: it calls statistical tools, explains the evidence and recommends a decision. **A human approves or rejects it.**
-
-**Business question:** Should the first gate in Cookie Cats move from level 30 to level 40?
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=16&duration=2000&pause=1000&repeat=false&color=F7E7B0&width=900&height=30&lines=An+LLM+agent+that+evaluates+a+mobile+game+A%2FB+test." alt="An LLM agent that evaluates a mobile game A/B test.">
+<br>
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=16&duration=2500&pause=1000&repeat=false&color=F7E7B0&width=900&height=30&lines=It+calls+statistical+tools+and+explains+the+evidence." alt="It calls statistical tools and explains the evidence.">
+<br>
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=16&duration=2500&pause=1000&repeat=false&color=D4AF37&width=900&height=30&lines=It+recommends+a+decision.+A+human+approves+or+rejects+it." alt="It recommends a decision. A human approves or rejects it.">
+<br><br>
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=18&duration=3000&pause=1000&repeat=false&color=D4AF37&width=900&height=35&lines=Business+question%3A" alt="Business question:">
+<br>
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=16&duration=3000&pause=1000&repeat=false&color=F7E7B0&width=900&height=30&lines=Should+the+first+gate+in+Cookie+Cats+move+from+level+30+to+40%3F" alt="Should the first gate in Cookie Cats move from level 30 to 40?">
 
 ## <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=28&duration=2500&pause=1000&repeat=false&color=D4AF37&vCenter=true&width=700&height=60&lines=Live+Demo" alt="Live Demo">
 
